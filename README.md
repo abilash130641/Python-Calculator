@@ -1,2 +1,10 @@
 # Python-Calculator
-This Calculator is created using python to perform operations like addition subtraction multiplication and division also perform conversion operation using a menu driven program
+This calculator is created using Python to perform basic arithmetic operations such as addition, subtraction, multiplication and division. It also performs unit conversions using a menu-driven program.
+
+Operations:
+        Addition
+        Subtraction
+        Multiplication
+        Division
+        Kilometers to miles conversion
+        Celsius to Fahrenheit conversion
